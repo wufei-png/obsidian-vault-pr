@@ -14,9 +14,9 @@ dependencies = ["pypdf>=5.0,<7", "PyYAML>=6.0,<7"]
 
 [dependency-groups]
 dev = [
-  "coverage[toml]==7.15.4",
-  "pyright==1.1.411",
-  "ruff==0.16.2",
+  "coverage[toml]==7.18.0",
+  "pyright==1.1.414",
+  "ruff==0.17.7",
 ]
 
 [project.scripts]
