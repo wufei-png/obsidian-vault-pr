@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "wufei-png" }]
-dependencies = ["pypdf>=5.0,<7", "PyYAML>=6.0,<7"]
+dependencies = ["pypdf>=5.0,<8", "PyYAML>=6.0,<7"]
 
 [dependency-groups]
 dev = [
